@@ -1,0 +1,12 @@
+{
+  "viewport": { "width": 1440, "height": 920 },
+  "initialWaitMs": 500,
+  "steps": [
+    { "click": { "selector": "header button" }, "waitMs": 400 },
+    { "click": { "selector": ".section-title .icon" }, "waitMs": 400 },
+    { "fill": { "selector": ".domain-field input", "value": "openai.com" }, "waitMs": 350 },
+    { "fill": { "selector": ".expected-field input", "value": "104.18.33.45" }, "waitMs": 350 },
+    { "click": { "selector": ".run-button" }, "waitMs": 8500 },
+    { "click": { "selector": ".inspector-actions button:first-child" }, "waitMs": 500 }
+  ]
+}
